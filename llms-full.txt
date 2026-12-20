@@ -1,0 +1,86 @@
+# Deepen Saha: full site content
+
+> Engineering leader with 10+ years building fintech platforms. I lead 4 verticals and ~35 engineers across LMS, lender integrations, payments and post-disbursements, and previously grew GrayQuest's engineering team from 12 to 70+.
+
+Source: https://deepensaha.com/ . Generated from the site's own data; last build 2026-12-20.
+
+## Key figures
+- 10+: Years building fintech platforms
+- ~35: Engineers across 4 verticals
+- $340M+: Enterprise lending integration
+- $150K+: Saved a year by in-house platforms
+
+## Work history
+### Director of Engineering, Rupeek Capital (Bengaluru), February 2026 to Present
+- Lead 4 engineering verticals (LMS, Lender Integrations, Payments, Post Disbursements) with ~35 engineers.
+- Architected Atlas, a localized RAG and agent harness for token-efficient, context-aware LLM retrieval: teams shipped 10 production-grade systems in 4-5 months and incident turnaround fell from 2 days to 1 hour.
+- Led re-architecture of the payments service and central orchestration platform into configurable, real-time platforms, cutting lender onboarding from 45 to 15 days with less regression.
+- Replaced paid SaaS with in-house platforms: Help Desk for Salesforce (~$100K per year), Project OS for Jira (~$36K per year), Waypoint ATS (~$16K per year) and self-hosted wiki.js for Confluence.
+- Built Bifrost to replace HAProxy as the external-services gateway, adding real-time routing updates, encryption and rate limiting for more resilient banking-partner and vendor integrations.
+- Delivered a Communication Engine (built and deployed in under 2 weeks), a Document Service for generation, e-signing and e-stamping, and a Template Engine that cut team bandwidth by 50%.
+- Built internal platforms: Forge (SOP automation for tech and customer support, faster resolution and onboarding), Tools Hub (single access point for internal and external tools), a Collection Portal for collection and auction partners, ForgeFlow (requirement-to-code pipeline) and a team cost visibility tool.
+- Led the entire senior-engineer hiring drive across all charters, and drove bank integrations and partnerships to speed up lender onboarding.
+
+### Vice President of Engineering, GrayQuest Education Finance (Mumbai), June 2021 to January 2026
+- Secured integration with the largest enterprise client, handling $340M+ of educational lending transactions and positioning GrayQuest in institutional financing.
+- Launched the Insurance vertical from concept to market, reaching ~$110K revenue in 8 months and expanding into retail Term and Health Insurance.
+- Grew the engineering team from 12 to 70+ across frontend, backend, DevOps and QA, with code review processes and standards that held quality at scale.
+- Redesigned development workflows with automation and AI tools, cutting MVP delivery from about 2 weeks to 7 days.
+- Led the move to a containerized architecture for reliability in high-traffic periods, and optimized loan disbursement and payment processing for peak admission-season loads.
+- Designed a shared services architecture across lending, insurance and analytics, and built ML-based automated customer support that reduced operational overhead.
+
+### Technical Lead, GrayQuest Education Finance (Mumbai), December 2019 to June 2021
+- Assembled the initial team of 12 engineers, establishing development practices and automated deployment pipelines.
+- Built the core lending platform from scratch, cutting loan processing times and improving data accuracy with validation checks.
+- Scaled repayment processing for rising transaction volumes while keeping accuracy, and drove platform automation and UX improvements that supported growth.
+
+### Senior Backend Engineer, Websites.co.in (Mumbai), July 2017 to December 2019
+- Built web services using Python and PHP for the website building platform, with focus on API performance and keeping the system stable under load.
+- Created an instant website builder that gained significant traction with over 100,000 downloads, becoming one of the company's key revenue drivers.
+- Developed automated SEO optimization tools that helped improve client website search rankings and visibility.
+- Improved team coordination and project delivery processes, leading to more consistent project completion timelines.
+
+### Software Engineer, Intellinects Ventures Pvt. Ltd. (Mumbai), June 2016 to July 2017
+- Developed web services for an educational technology platform, optimizing system performance during high-usage periods like exam seasons.
+- Created automated evaluation systems for educational assessments, improving processing efficiency and reducing manual errors.
+- Built student information management systems that streamlined data access and reporting for educational institutions.
+
+### Freelance Web Developer, Freelance (Mumbai), January 2014 to June 2016
+- Developed custom web applications and e-commerce solutions for small businesses and startups, helping clients streamline their operations and reduce costs.
+- Built strong client relationships through reliable project delivery and clear communication, resulting in consistent referrals and repeat projects.
+
+## Skills
+- Leadership & Strategy: Team Scaling, Cross-functional Collaboration, Product Development, Business Growth Strategy, Organizational Design, Build-vs-Buy & Cost Optimization
+- Technical Architecture: Microservices, Payment Systems, AI/ML Implementation, Infrastructure Modernization, API Development, System Design, Platform Engineering, Developer Productivity
+- Domain Expertise: Fintech Platforms, EdTech Solutions, E-commerce Systems, Digital Lending, Insurance Products, Regulatory Compliance
+- Technology Stack: Python, Go, PHP, ReactJS, Django, Laravel, MySQL, MongoDB, PostgreSQL, AWS, Docker, Kubernetes
+
+## Frequently asked questions
+**Who is Deepen Saha?** Deepen Saha is the Director of Engineering at Rupeek Capital in Bengaluru, India, with 10+ years building fintech platforms. He is also known online as technopolist.
+
+**What does Deepen Saha do at Rupeek Capital?** He leads 4 engineering verticals (LMS, lender integrations, payments and post-disbursements) with about 35 engineers, and has delivered 10 in-house platforms including a Communication Engine, Document Service and Template Engine.
+
+**What is Atlas?** Atlas is a localized RAG and agent harness Deepen Saha architected at Rupeek for token-efficient, context-aware LLM retrieval. Teams shipped 10 production-grade systems in 4-5 months and production-incident turnaround fell from 2 days to 1 hour.
+
+**What did Deepen Saha do at GrayQuest Education Finance?** From 2019 to 2026 he grew from Technical Lead to Vice President of Engineering, scaling the engineering team from 12 to 70+, building the core lending platform, securing a $340M+ enterprise integration and launching an insurance vertical that reached about $110K revenue in 8 months.
+
+**What technologies and domains does Deepen Saha work in?** Fintech and digital lending, payment systems, microservices, AI/ML and RAG, and platform engineering, using Python, Go, PHP, ReactJS, Django, Laravel, MySQL, MongoDB, PostgreSQL, AWS, Docker and Kubernetes.
+
+**Where can I find Deepen Saha's writing and profiles?** His articles are on Medium at medium.com/@technopolist, his code is on GitHub at github.com/deepensaha, and he is on LinkedIn at linkedin.com/in/deepensaha.
+
+## Articles (on this site and on Medium)
+- [Master Your Day: The Power of Time Boxing](https://medium.com/@technopolist/master-your-day-the-power-of-time-boxing-06f7224a3375) (2024-08-24): Have you ever felt like you are running out of time as your to-do list grows and grows? With time boxing, you can get more things done at the same time.
+- [Unleashing Value: Lean Development in Fintech Industry](https://medium.com/@technopolist/unleashing-value-lean-development-in-fintech-industry-c629dcbbdaad) (2023-01-14): As the fintech industry continues to grow and evolve, it's essential for organizations to stay ahead of the curve and deliver products that meet the end user's needs by leveraging lean development.
+- [Lean Thinking — What, Why, and How](https://medium.com/@technopolist/lean-thinking-what-why-and-how-65bf1a6c9a13) (2021-08-02): A simple yet effective concept, you would think Lean Thinking would come to us naturally, but it doesn’t. To know more about this, read on.
+- [Django Logging — A Weapon for Debuggers](https://medium.com/@technopolist/django-logging-a-weapon-for-debuggers-490926d06715) (2020-09-09): Django logging configuration and usage for Beginners
+
+## Profiles
+- Github: https://github.com/deepensaha
+- LinkedIn: https://www.linkedin.com/in/deepensaha/
+- Angel List: https://angel.co/u/deepensaha
+- Stack Overflow: https://stackoverflow.com/users/1920695/deepen-saha
+- HackerRank: https://www.hackerrank.com/deepensaha
+- Twitter: https://twitter.com/technopolist
+- Instagram: https://www.instagram.com/technopolist/
+- Medium: https://medium.com/@technopolist
+
